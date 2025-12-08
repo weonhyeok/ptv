@@ -7,6 +7,7 @@
 - `main.py` : 시뮬레이션 실행 및 모델 학습 호출
 - `predict.py` : LightGBM 모델 학습 및 평가 기능
 - `requirements.txt` : 필요한 Python 패키지 목록
+- `whole_ltv_seg_1month` : 1개월 값으로 6개월 후 추정
 - `*.png` : 학습 결과 분포 시각화 이미지
 - `README.md` : 프로젝트 소개 및 사용법
 
